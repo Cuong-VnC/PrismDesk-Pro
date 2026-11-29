@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PrismDesk — Privacy Policy | DKC MediaSoft</title>
+  <meta name="description" content="Official Privacy Policy for PrismDesk by DKC MediaSoft. 100% Offline Desktop Utility Studio — Zero Cloud Upload, Zero Tracking, Zero Telemetry." />
+  <style>
+    :root {
+      --bg: #f3f5fa;
+      --bg-grad: radial-gradient(circle at 12% 10%, rgba(0, 113, 227, 0.14), transparent 38%),
+                 radial-gradient(circle at 88% 14%, rgba(99, 102, 241, 0.12), transparent 36%),
+                 radial-gradient(circle at 50% 90%, rgba(16, 185, 129, 0.08), transparent 42%);
+      --surface: rgba(255, 255, 255, 0.78);
+      --surface-solid: #ffffff;
+      --surface-subtle: rgba(248, 250, 252, 0.85);
+      --border: rgba(15, 23, 42, 0.09);
+      --border-strong: rgba(15, 23, 42, 0.15);
+      --text: #0f172a;
+      --text-2: #475569;
+      --text-3: #64748b;
+      --tint: #0071e3;
+      --tint-soft: rgba(0, 113, 227, 0.10);
+      --green: #059669;
+      --green-soft: rgba(16, 185, 129, 0.12);
+      --shadow: 0 20px 50px rgba(15, 23, 42, 0.07), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --radius-lg: 22px;
+      --radius-md: 14px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b0f19;
+      --bg-grad: radial-gradient(circle at 14% 10%, rgba(56, 189, 248, 0.14), transparent 38%),
+                 radial-gradient(circle at 86% 12%, rgba(99, 102, 241, 0.16), transparent 38%),
+                 radial-gradient(circle at 50% 92%, rgba(16, 185, 129, 0.10), transparent 40%);
+      --surface: rgba(20, 27, 45, 0.76);
+      --surface-solid: #141b2d;
+      --surface-subtle: rgba(30, 41, 59, 0.55);
+      --border: rgba(255, 255, 255, 0.10);
+      --border-strong: rgba(255, 255, 255, 0.18);
+      --text: #f8fafc;
+      --text-2: #cbd5e1;
+      --text-3: #94a3b8;
+      --tint: #38bdf8;
+      --tint-soft: rgba(56, 189, 248, 0.14);
+      --green: #34d399;
+      --green-soft: rgba(16, 185, 129, 0.16);
+      --shadow: 0 24px 60px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI Variable", "Segoe UI", Roboto, "Noto Sans JP", "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      background-image: var(--bg-grad);
+      background-attachment: fixed;
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Sticky Liquid Glass Topbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(22px) saturate(180%);
+      -webkit-backdrop-filter: blur(22px) saturate(180%);
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .brand-logo {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #0071e3 0%, #5856d6 55%, #06b6d4 100%);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 6px 18px rgba(0, 113, 227, 0.30);
+      flex-shrink: 0;
+    }
+    .brand-title {
+      font-weight: 700;
+      font-size: 15.5px;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .brand-sub {
+      font-size: 11.5px;
+      color: var(--text-3);
+      font-weight: 500;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .lang-group {
+      display: inline-flex;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      padding: 3px;
+      border-radius: 11px;
+      gap: 2px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--text-2);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .lang-btn:hover { color: var(--text); }
+    .lang-btn.active {
+      background: var(--tint);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 113, 227, 0.28);
+    }
+    .theme-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      color: var(--text-2);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      font-size: 15px;
+    }
+    .theme-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    /* Main Layout */
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 34px 20px 64px;
+    }
+
+    /* Hero Glass Card */
+    .hero {
+      background: var(--surface);
+      backdrop-filter: blur(24px) saturate(160%);
+      -webkit-backdrop-filter: blur(24px) saturate(160%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+      padding: 34px 32px;
+      margin-bottom: 24px;
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .pill-green { background: var(--green-soft); color: var(--green); }
+    .pill-blue { background: var(--tint-soft); color: var(--tint); }
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(26px, 4vw, 34px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.18;
+    }
+    .hero-desc {
+      margin: 0 0 18px;
+      color: var(--text-2);
+      font-size: 15px;
+      max-width: 760px;
+    }
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--text-3);
+    }
+    .meta-bar strong { color: var(--text); font-weight: 600; }
+
+    /* Nutrition Label Summary Cards */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 26px;
+    }
+    .summary-card {
+      background: var(--surface);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+    }
+    .summary-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--tint-soft);
+      color: var(--tint);
+      display: grid;
+      place-items: center;
+      margin-bottom: 10px;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .summary-card.green .summary-icon {
+      background: var(--green-soft);
+      color: var(--green);
+    }
+    .summary-title {
+      font-size: 14px;
+      font-weight: 700;
+      margin: 0 0 5px;
+      color: var(--text);
+    }
+    .summary-text {
+      font-size: 12.5px;
+      color: var(--text-2);
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    /* Policy Body Card */
+    .policy-card {
+      background: var(--surface);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+      padding: 32px;
+    }
+    .section {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .section:first-child { padding-top: 0; }
+    .section:last-child { border-bottom: 0; padding-bottom: 0; }
+
+    .section h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .sec-num {
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: var(--tint-soft);
+      color: var(--tint);
+      font-size: 12px;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .section p {
+      margin: 0 0 10px;
+      color: var(--text-2);
+      font-size: 14.5px;
+    }
+    .section p:last-child { margin-bottom: 0; }
+    .section ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: var(--text-2);
+      font-size: 14px;
+    }
+    .section li { margin-bottom: 6px; }
+    .section li strong { color: var(--text); }
+
+    /* Permissions Table */
+    .perm-table-wrap {
+      overflow-x: auto;
+      margin-top: 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    th, td {
+      padding: 11px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tr:last-child td { border-bottom: 0; }
+    th {
+      font-weight: 700;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-3);
+      background: rgba(15, 23, 42, 0.025);
+    }
+    td { color: var(--text-2); }
+    td:first-child { color: var(--text); font-weight: 600; white-space: nowrap; }
+
+    /* Contact Box */
+    .contact-box {
+      margin-top: 14px;
+      padding: 16px 18px;
+      border-radius: 14px;
+      background: var(--tint-soft);
+      border: 1px solid rgba(0, 113, 227, 0.22);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13.5px;
+    }
+    .contact-box strong { color: var(--text); }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 12.5px;
+      color: var(--text-3);
+    }
+
+    @media (max-width: 640px) {
+      .hero, .policy-card { padding: 22px 18px; }
+      td:first-child { white-space: normal; }
+    }
+    @media print {
+      .topbar { position: static; backdrop-filter: none; }
+      .controls { display: none; }
+      body { background: #fff; color: #000; }
+      .hero, .policy-card, .summary-card { box-shadow: none; background: #fff; border: 1px solid #ddd; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2.5L21 18.5H3L12 2.5Z" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M12 2.5L15.6 18.5M12 2.5L8.4 18.5" stroke="white" stroke-opacity="0.7" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">PrismDesk</div>
+          <div class="brand-sub">DKC MediaSoft · Microsoft Store</div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="lang-group" role="tablist" aria-label="Language Selector">
+          <button class="lang-btn" data-lang="en" type="button">EN</button>
+          <button class="lang-btn" data-lang="vi" type="button">VI</button>
+          <button class="lang-btn" data-lang="ja" type="button">日本語</button>
+          <button class="lang-btn" data-lang="de" type="button">DE</button>
+          <button class="lang-btn" data-lang="fr" type="button">FR</button>
+        </div>
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle theme" title="Light / Dark">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="app"></main>
+
+  <footer id="footer"></footer>
+
+  <script>
+    const CONTENT = {
+      en: {
+        pageTitle: "PrismDesk — Privacy Policy | DKC MediaSoft",
+        pillOffline: "100% Offline Processing",
+        pillZero: "Zero Cloud Upload · Zero Tracking",
+        h1: "Privacy Policy",
+        heroDesc: "PrismDesk is an offline-first Windows desktop utility studio published by DKC MediaSoft. Your files, documents, screenshots, OCR scans, screen recordings, and clipboard history never leave your computer.",
+        metaPublisherLabel: "Publisher",
+        metaProductLabel: "Application",
+        metaPackageLabel: "Package Identity",
+        metaUpdatedLabel: "Effective Date",
+        metaUpdatedVal: "November 29, 2026",
+        summary: [
+          { icon: "✓", green: true, title: "Zero Data Collection", text: "We do not collect, harvest, sell, rent, or transmit your personal files or usage analytics." },
+          { icon: "⌂", green: true, title: "100% On-Device", text: "PDF editing, OCR, SOP guides, AI Privacy Firewall, Video & Vault run locally on your Windows PC." },
+          { icon: "⊘", green: false, title: "No Ads or Telemetry", text: "Zero third-party ad SDKs, zero behavioral trackers, and zero hidden background cloud sync." },
+          { icon: "★", green: false, title: "Microsoft Store Billing", text: "Optional Pro Lifetime purchases are processed securely by Microsoft Commerce — we never see card data." }
+        ],
+        thPerm: "Capability / Access",
+        thPurpose: "Why It Is Used",
+        thStorage: "Where Data Stays",
+        sections: [
+          {
+            title: "Scope & Publisher Identity",
+            p: [
+              "This Privacy Policy applies to the PrismDesk desktop application and its optional Microsoft Store add-on PrismDesk Pro (Lifetime) (Store ID: 9NPGLQMKK222), published by DKC MediaSoft (Package Identity: DKCMediaSoft.PrismDesk).",
+              "By installing or using PrismDesk, you acknowledge the privacy practices described in this document."
+            ]
+          },
+          {
+            title: "No Personal Data Collection & Offline-First Architecture",
+            p: [
+              "PrismDesk is engineered so that every document, image, invoice, PDF, screen capture, video recording, spreadsheet, and text snippet you process remains strictly on your local Windows device."
+            ],
+            ul: [
+              "<strong>Zero Cloud Uploads:</strong> Files opened in PDF Workbench, Neural OCR, Smart Scan, Auto-SOP Studio, AI Privacy Firewall, Media Lab, File Hub, or Automation Workflows are processed locally and are never uploaded to DKC MediaSoft servers or external AI clouds.",
+              "<strong>Zero Telemetry & Analytics:</strong> PrismDesk does not include advertising networks, third-party analytics SDKs, crash-dump uploaders, or behavioral tracking.",
+              "<strong>Offline Document Rendering:</strong> Built-in document conversion enforces strict offline network blocking and Content Security Policy isolation so local files cannot leak externally."
+            ]
+          },
+          {
+            title: "Local Device Access & Permissions Explained",
+            p: [
+              "To perform desktop productivity tasks you explicitly initiate, PrismDesk accesses local system resources solely on your device:"
+            ],
+            table: [
+              ["User-Selected Files & Folders", "Read and save PDFs, images, Office files, archives, Watch Folders, and Folder Sync only in locations you explicitly select.", "100% Local Disk"],
+              ["Screen, Window & Audio Capture", "Capture screenshots, SOP steps, and Screen Studio recordings (optional microphone & webcam PiP) only when you start capture or recording.", "100% Local RAM / Disk"],
+              ["Clipboard History", "Store recent copied text locally for quick paste. Automatically ignores sensitive entries marked by password managers (ExcludeClipboardContentFromMonitorProcessing) and encrypts stored history using Windows DPAPI.", "Encrypted Local File (DPAPI)"],
+              ["Encrypted File Vault", "Encrypt and decrypt sensitive files using strong authenticated encryption derived from your password. Passwords are never stored or recoverable by DKC MediaSoft.", "100% Local Disk"]
+            ]
+          },
+          {
+            title: "Licensing, 3-Day Free Trial & Microsoft Commerce Payments",
+            p: [
+              "PrismDesk offers a Free tier, an automatic 3-day full Pro trial on first installation, and an optional one-time PrismDesk Pro (Lifetime) upgrade via the Microsoft Store."
+            ],
+            ul: [
+              "<strong>Microsoft Store as Merchant of Record:</strong> All purchases, receipts, taxes, and refunds are handled directly by Microsoft Corporation through Windows.Services.Store (Microsoft Commerce). DKC MediaSoft never receives or stores your credit card number, billing address, or Microsoft account password.",
+              "<strong>Local Anti-Abuse Trial State:</strong> To enforce the 3-day trial fairly, PrismDesk stores an encrypted local trial timestamp protected with Windows DPAPI and a one-way cryptographic hash of the local Windows machine identifier. This hash never leaves your computer and cannot be used to identify you personally."
+            ]
+          },
+          {
+            title: "Data Retention, Deletion & User Control",
+            p: [
+              "Because DKC MediaSoft does not operate user-data servers, you maintain 100% ownership and control of your data at all times:"
+            ],
+            ul: [
+              "You may clear your Clipboard History, saved Custom Workflows, Scratchpad notes, or output files inside the application at any time.",
+              "Uninstalling PrismDesk via Windows Settings removes the application. Any local files you exported remain safely in the folders you chose.",
+              "Files encrypted with PrismDesk Vault remain decryptable forever in the Free tier — your data is never locked behind a paywall."
+            ]
+          },
+          {
+            title: "Children's Privacy",
+            p: [
+              "PrismDesk is a general-audience desktop productivity tool suitable for all ages. Because PrismDesk collects no personal information from any user, it complies with the Children's Online Privacy Protection Act (COPPA) and equivalent international regulations."
+            ]
+          },
+          {
+            title: "International Privacy Rights (GDPR, CCPA, APPI & Vietnam PDPD)",
+            p: [
+              "PrismDesk is designed to comply with the EU General Data Protection Regulation (GDPR), California Consumer Privacy Act (CCPA/CPRA), Japan's Act on the Protection of Personal Information (APPI), and Vietnam Decree 13/2023/ND-CP (PDPD) by adhering to strict data minimization: zero personal data is collected, transferred cross-border, or processed on external servers.",
+              "For billing or Microsoft account data associated with Microsoft Store purchases, please manage your privacy settings through your Microsoft Account Privacy Dashboard."
+            ]
+          },
+          {
+            title: "Changes to This Policy & Contact",
+            p: [
+              "We may update this Privacy Policy if new features or legal requirements arise. The Effective Date at the top of this page always reflects the latest revision.",
+              "If you have any privacy questions, support requests, or compliance inquiries, please contact the publisher directly:"
+            ],
+            contact: true
+          }
+        ],
+        contactPublisher: "Publisher: DKC MediaSoft",
+        contactStore: "Microsoft Store Product: PrismDesk · Add-on ID: 9NPGLQMKK222",
+        footer: "© 2026 DKC MediaSoft. All rights reserved. PrismDesk — 100% Offline Desktop Utility Studio."
+      },
+
+      vi: {
+        pageTitle: "PrismDesk — Chính Sách Quyền Riêng Tư | DKC MediaSoft",
+        pillOffline: "Xử lý 100% Ngoại tuyến",
+        pillZero: "Không tải lên đám mây · Không theo dõi",
+        h1: "Chính Sách Quyền Riêng Tư",
+        heroDesc: "PrismDesk là bộ công cụ văn phòng & sáng tạo chạy hoàn toàn ngoại tuyến trên Windows do DKC MediaSoft phát hành. Mọi tệp tin, tài liệu, ảnh chụp, kết quả quét OCR, video quay màn hình và lịch sử clipboard của bạn tuyệt đối không rời khỏi máy tính.",
+        metaPublisherLabel: "Nhà phát hành",
+        metaProductLabel: "Ứng dụng",
+        metaPackageLabel: "Mã gói Store",
+        metaUpdatedLabel: "Ngày hiệu lực",
+        metaUpdatedVal: "29/11/2026",
+        summary: [
+          { icon: "✓", green: true, title: "Không thu thập dữ liệu", text: "Chúng tôi không thu thập, khai thác, mua bán hay truyền tải dữ liệu cá nhân hoặc tệp của bạn." },
+          { icon: "⌂", green: true, title: "100% trên máy tính", text: "PDF, OCR, tạo SOP, Tường lửa Bảo mật AI, Video & Két Vault đều xử lý trực tiếp trên PC Windows." },
+          { icon: "⊘", green: false, title: "Không quảng cáo & Theo dõi", text: "Không tích hợp SDK quảng cáo, không theo dõi hành vi, không đồng bộ đám mây ngầm." },
+          { icon: "★", green: false, title: "Thanh toán Microsoft Store", text: "Giao dịch nâng cấp Pro trọn đời do Microsoft Commerce xử lý an toàn — chúng tôi không lưu thông tin thẻ." }
+        ],
+        thPerm: "Quyền truy cập cục bộ",
+        thPurpose: "Mục đích sử dụng",
+        thStorage: "Nơi lưu trữ dữ liệu",
+        sections: [
+          {
+            title: "Phạm vi áp dụng & Thông tin Nhà phát hành",
+            p: [
+              "Chính sách Quyền riêng tư này áp dụng cho phần mềm máy tính PrismDesk và gói mở rộng tùy chọn PrismDesk Pro (Trọn đời) trên Microsoft Store (Store ID: 9NPGLQMKK222), do DKC MediaSoft phát hành (Mã định danh gói: DKCMediaSoft.PrismDesk).",
+              "Khi cài đặt hoặc sử dụng PrismDesk, bạn đồng ý với các nguyên tắc bảo vệ quyền riêng tư minh bạch dưới đây."
+            ]
+          },
+          {
+            title: "Cam kết Không thu thập dữ liệu & Kiến trúc Ngoại tuyến 100%",
+            p: [
+              "PrismDesk được thiết kế ngay từ lõi để mọi tài liệu, hóa đơn, ảnh chụp, file PDF, video quay màn hình, bảng tính và văn bản của bạn luôn nằm tuyệt đối trên máy tính cá nhân."
+            ],
+            ul: [
+              "<strong>Không tải tệp lên đám mây:</strong> Toàn bộ tệp mở trong Bộ công cụ PDF, Trích xuất OCR, Quét thông minh, Tạo SOP, Tường lửa Bảo mật AI, Xử lý ảnh/video, Trung tâm tệp hay Quy trình tự động đều xử lý cục bộ và không bao giờ gửi tới máy chủ của DKC MediaSoft hay bất kỳ dịch vụ AI bên ngoài nào.",
+              "<strong>Không theo dõi & Không quảng cáo:</strong> Phần mềm không chứa mã theo dõi hành vi (telemetry), không quảng cáo bên thứ ba và không gửi báo cáo sự cố ngầm.",
+              "<strong>Chuyển đổi tài liệu cách ly mạng:</strong> Quá trình chuyển đổi tài liệu nội bộ áp dụng chặn DNS ra ngoài và chính sách bảo mật CSP nghiêm ngặt để ngăn mọi rò rỉ dữ liệu."
+            ]
+          },
+          {
+            title: "Giải thích Quyền truy cập Thiết bị Cục bộ",
+            p: [
+              "Để thực hiện đúng các thao tác bạn chủ động yêu cầu, PrismDesk chỉ truy cập tài nguyên cục bộ trên Windows như sau:"
+            ],
+            table: [
+              ["Tệp & Thư mục bạn chọn", "Đọc và xuất PDF, ảnh, tài liệu Office, kho nén ZIP, Thư mục tự động và Đồng bộ thư mục đúng tại đường dẫn bạn chọn.", "100% Ổ đĩa cục bộ"],
+              ["Chụp & Quay màn hình, Mic/Webcam", "Chụp ảnh màn hình, tạo bước hướng dẫn SOP và quay video Studio (kèm micro/webcam tùy chọn) chỉ khi bạn chủ động bấm nút.", "100% RAM / Ổ đĩa cục bộ"],
+              ["Lịch sử Clipboard", "Lưu các đoạn văn bản bạn sao chép cục bộ để dán nhanh. Tự động bỏ qua dữ liệu nhạy cảm từ trình quản lý mật khẩu (ExcludeClipboardContentFromMonitorProcessing) và mã hóa tệp lịch sử bằng Windows DPAPI.", "Tệp mã hóa cục bộ (DPAPI)"],
+              ["Két mã hóa tệp Vault", "Mã hóa và giải mã tệp riêng tư bằng mật khẩu do bạn tự đặt. DKC MediaSoft không bao giờ lưu trữ hoặc có thể truy cập mật khẩu của bạn.", "100% Ổ đĩa cục bộ"]
+            ]
+          },
+          {
+            title: "Bản quyền, Dùng thử 3 ngày & Thanh toán Microsoft Commerce",
+            p: [
+              "PrismDesk cung cấp gói Miễn phí, gói Dùng thử Pro 3 ngày tự động khi cài đặt lần đầu, và gói nâng cấp mua đứt 1 lần PrismDesk Pro (Trọn đời) thông qua Microsoft Store."
+            ],
+            ul: [
+              "<strong>Microsoft Store xử lý thanh toán:</strong> Toàn bộ quá trình thanh toán, xuất hóa đơn, thuế và hoàn tiền do Microsoft Corporation đảm nhiệm qua Windows.Services.Store (Microsoft Commerce). DKC MediaSoft không thu thập hay nhìn thấy số thẻ ngân hàng, địa chỉ thanh toán hay mật khẩu tài khoản Microsoft của bạn.",
+              "<strong>Trạng thái Dùng thử chống lạm dụng cục bộ:</strong> Để đảm bảo công bằng cho bản dùng thử 3 ngày, PrismDesk lưu mốc thời gian dùng thử cục bộ được mã hóa bằng Windows DPAPI cùng mã băm một chiều (hash) của mã định danh máy tính. Dữ liệu này hoàn toàn ở trên máy của bạn, không gửi lên mạng và không dùng để nhận diện cá nhân."
+            ]
+          },
+          {
+            title: "Lưu trữ, Xóa dữ liệu & Quyền kiểm soát của Người dùng",
+            p: [
+              "Vì DKC MediaSoft không lưu trữ dữ liệu người dùng trên máy chủ, bạn nắm toàn quyền 100% đối với dữ liệu của mình:"
+            ],
+            ul: [
+              "Bạn có thể xóa Lịch sử Clipboard, Quy trình tự động đã lưu, ghi chú Scratchpad hoặc tệp đã xuất bất cứ lúc nào ngay trong phần mềm.",
+              "Khi gỡ cài đặt PrismDesk qua Cài đặt Windows, ứng dụng sẽ được gỡ sạch; các tài liệu bạn đã xuất vẫn được giữ nguyên an toàn trong thư mục bạn chọn.",
+              "Tệp đã mã hóa bằng PrismDesk Vault luôn có thể giải mã miễn phí trọn đời ngay cả trên gói Free — dữ liệu của bạn không bao giờ bị khóa."
+            ]
+          },
+          {
+            title: "Quyền riêng tư của Trẻ em",
+            p: [
+              "PrismDesk là công cụ hỗ trợ học tập và làm việc văn phòng phù hợp với mọi lứa tuổi. Do không thu thập bất kỳ dữ liệu cá nhân nào từ người dùng, phần mềm tuân thủ đầy đủ các quy định bảo vệ trẻ em như COPPA và pháp luật tương đương."
+            ]
+          },
+          {
+            title: "Tuân thủ Pháp luật Quốc tế & Việt Nam (Nghị định 13/2023/NĐ-CP, GDPR, CCPA, APPI)",
+            p: [
+              "PrismDesk đáp ứng nguyên tắc tối thiểu hóa dữ liệu nghiêm ngặt theo Nghị định 13/2023/NĐ-CP của Việt Nam, GDPR (Châu Âu), CCPA (Hoa Kỳ) và APPI (Nhật Bản): không thu thập dữ liệu cá nhân, không chuyển dữ liệu xuyên biên giới và không xử lý dữ liệu trên máy chủ bên ngoài.",
+              "Đối với dữ liệu giao dịch thuộc hệ thống Microsoft Store, bạn có thể quản lý trực tiếp trong Bảng điều khiển quyền riêng tư tài khoản Microsoft."
+            ]
+          },
+          {
+            title: "Cập nhật Chính sách & Liên hệ Hỗ trợ",
+            p: [
+              "Chính sách này có thể được cập nhật khi phần mềm bổ sung tính năng mới hoặc theo quy định pháp luật. Ngày hiệu lực ở đầu trang luôn thể hiện phiên bản mới nhất.",
+              "Mọi thắc mắc về quyền riêng tư hoặc hỗ trợ kỹ thuật, vui lòng liên hệ trực tiếp nhà phát hành:"
+            ],
+            contact: true
+          }
+        ],
+        contactPublisher: "Nhà phát hành: DKC MediaSoft",
+        contactStore: "Sản phẩm Microsoft Store: PrismDesk · Mã gói Pro: 9NPGLQMKK222",
+        footer: "© 2026 DKC MediaSoft. Bảo lưu mọi quyền. PrismDesk — Bộ Công Cụ Văn Phòng Ngoại Tuyến 100%."
+      },
+
+      ja: {
+        pageTitle: "PrismDesk — プライバシーポリシー | DKC MediaSoft",
+        pillOffline: "100% オフライン処理",
+        pillZero: "クラウド送信なし · トラッキングなし",
+        h1: "プライバシーポリシー",
+        heroDesc: "PrismDesk は DKC MediaSoft が提供する完全オフライン型の Windows デスクトップ業務ツールです。ファイル、PDF、請求書OCR、画面録画、手順書、クリップボード履歴が外部サーバーへ送信されることは一切ありません。",
+        metaPublisherLabel: "発行元",
+        metaProductLabel: "製品名",
+        metaPackageLabel: "パッケージID",
+        metaUpdatedLabel: "発効日",
+        metaUpdatedVal: "2026年11月29日",
+        summary: [
+          { icon: "✓", green: true, title: "個人情報収集ゼロ", text: "個人データや利用履歴の収集・販売・外部送信は一切行いません。" },
+          { icon: "⌂", green: true, title: "100% PC内で完結", text: "PDF編集、OCR、手順書作成、AIプライバシー保護、暗号化Vaultはすべてローカル実行されます。" },
+          { icon: "⊘", green: false, title: "広告・テレメトリなし", text: "広告SDK、行動追跡、バックグラウンドでの自動クラウド同期は一切含まれません。" },
+          { icon: "★", green: false, title: "Microsoft Store 決済", text: "Pro買い切り版の決済は Microsoft Commerce が安全に処理し、当社はカード情報を保持しません。" }
+        ],
+        thPerm: "ローカルアクセス権限",
+        thPurpose: "利用目的",
+        thStorage: "データ保存場所",
+        sections: [
+          {
+            title: "適用範囲および発行元情報",
+            p: [
+              "本プライバシーポリシーは、DKC MediaSoft が発行する Windows アプリケーション「PrismDesk」および Microsoft Store アドオン「PrismDesk Pro（買い切り版）」（Store ID: 9NPGLQMKK222、パッケージID: DKCMediaSoft.PrismDesk）に適用されます。"
+            ]
+          },
+          {
+            title: "個人データの非収集とオフライン設計",
+            p: [
+              "PrismDesk は、お客様が処理するすべての文書、画像、PDF、スクリーンショット、録画データ、スプレッドシートが常にローカルPC内に留まるように設計されています。"
+            ],
+            ul: [
+              "<strong>クラウド送信なし：</strong> PDF編集、高精度OCR、スマートスキャン、手順書作成（SOP）、AIプライバシーファイアウォール、ファイル管理・自動化で扱うファイルは外部サーバーへ一切アップロードされません。",
+              "<strong>トラッキング・広告なし：</strong> 第三者広告SDK、行動分析ツール、自動クラッシュ送信機能は組み込まれていません。",
+              "<strong>オフライン文書変換：</strong> 内部の文書変換処理は厳格なオフライン分離とCSP制限により外部通信を遮断します。"
+            ]
+          },
+          {
+            title: "端末権限およびローカル機能の利用について",
+            p: [
+              "ユーザーが明示的に実行した機能のためにのみ、以下のローカルリソースへアクセスします。"
+            ],
+            table: [
+              ["ユーザーが選択したファイル・フォルダ", "PDF・画像・Office変換・ZIP・監視フォルダ・フォルダ同期において、ユーザーが指定したパスのみを読み書きします。", "100% ローカルディスク"],
+              ["画面・ウィンドウ・音声録画", "スクリーンショット、手順書撮影、画面録画（マイク・WebカメラPiP含む）はユーザー操作時のみ動作します。", "100% ローカルメモリ/ディスク"],
+              ["クリップボード履歴", "コピー履歴をローカル保存します。パスワード管理アプリの保護フラグ（ExcludeClipboardContentFromMonitorProcessing）を尊重し、履歴は Windows DPAPI で暗号化保存します。", "ローカル暗号化ファイル（DPAPI）"],
+              ["暗号化ファイル Vault", "ユーザー設定のパスワードにより認証付き暗号化を行います。パスワードは保存されず、当社が復元することはできません。", "100% ローカルディスク"]
+            ]
+          },
+          {
+            title: "ライセンス・3日間無料試用・Microsoft Commerce 決済",
+            p: [
+              "PrismDesk は無料版、初回起動時の3日間Proトライアル、および Microsoft Store 経由の買い切り型「PrismDesk Pro」を提供しています。"
+            ],
+            ul: [
+              "<strong>Microsoft Store による決済処理：</strong> 購入、領収書、税金、返金はすべて Microsoft Corporation（Windows.Services.Store）が処理します。DKC MediaSoft がクレジットカード番号や請求先情報を受領・保存することはありません。",
+              "<strong>ローカル試用管理：</strong> 3日間トライアルの公正な管理のため、Windows DPAPI で暗号化された開始日時と端末識別子の一方向ハッシュをローカルのみに保存します。外部へ送信されることはありません。"
+            ]
+          },
+          {
+            title: "データの保持・削除およびユーザーの管理権",
+            p: [
+              "当社サーバー上にユーザーデータは存在しないため、お客様がすべてのデータを完全に管理できます。"
+            ],
+            ul: [
+              "クリップボード履歴、保存済みワークフロー、メモ、出力ファイルはアプリ内またはWindows上からいつでも削除できます。",
+              "Vault で暗号化したファイルは、無料版のままでも永久に復号可能です。"
+            ]
+          },
+          {
+            title: "お子様のプライバシー",
+            p: [
+              "PrismDesk は全年齢向けの業務・学習ツールであり、個人情報を一切収集しないため、COPPA および各国の児童プライバシー保護法令に準拠しています。"
+            ]
+          },
+          {
+            title: "国際プライバシー法規への準拠（APPI・GDPR・CCPA）",
+            p: [
+              "PrismDesk は、日本の個人情報保護法（APPI）、EU一般データ保護規則（GDPR）、米国CCPA等のデータ最小化原則に準拠し、個人データの収集・越境移転・外部サーバー処理を一切行いません。"
+            ]
+          },
+          {
+            title: "ポリシーの改定およびお問い合わせ",
+            p: [
+              "機能追加や法令改正に伴い本ポリシーを改定する場合があります。最新版は本ページ上部の発効日に反映されます。お問い合わせは以下までご連絡ください。"
+            ],
+            contact: true
+          }
+        ],
+        contactPublisher: "発行元：DKC MediaSoft",
+        contactStore: "Microsoft Store 製品：PrismDesk · アドオンID：9NPGLQMKK222",
+        footer: "© 2026 DKC MediaSoft. All rights reserved. PrismDesk — 100% オフライン デスクトップスタジオ。"
+      },
+
+      de: {
+        pageTitle: "PrismDesk — Datenschutzerklärung | DKC MediaSoft",
+        pillOffline: "100 % Offline-Verarbeitung",
+        pillZero: "Kein Cloud-Upload · Kein Tracking",
+        h1: "Datenschutzerklärung",
+        heroDesc: "PrismDesk ist eine vollständig offline arbeitende Windows-Desktop-Suite von DKC MediaSoft. Ihre Dokumente, PDFs, OCR-Scans, Screenshots, Bildschirmaufnahmen und die Zwischenablage verlassen niemals Ihren Computer.",
+        metaPublisherLabel: "Herausgeber",
+        metaProductLabel: "Anwendung",
+        metaPackageLabel: "Paket-ID",
+        metaUpdatedLabel: "Stand",
+        metaUpdatedVal: "29. November 2026",
+        summary: [
+          { icon: "✓", green: true, title: "Keine Datenerhebung", text: "Wir erheben, verkaufen oder übertragen keinerlei personenbezogene Daten oder Nutzungsanalysen." },
+          { icon: "⌂", green: true, title: "100 % Lokal auf dem PC", text: "PDF-Suite, OCR, SOP-Anleitungen, Datenschutz-Firewall, Video & Tresor laufen vollständig lokal." },
+          { icon: "⊘", green: false, title: "Keine Werbung / Telemetrie", text: "Keine Werbe-SDKs, keine Verhaltens-Tracker und keine versteckte Cloud-Synchronisierung." },
+          { icon: "★", green: false, title: "Microsoft Store Abrechnung", text: "Optionale Pro-Käufe erfolgen sicher über Microsoft Commerce — wir sehen niemals Zahlungsdaten." }
+        ],
+        thPerm: "Lokaler Zugriff",
+        thPurpose: "Verwendungszweck",
+        thStorage: "Speicherort",
+        sections: [
+          {
+            title: "Geltungsbereich & Verantwortlicher",
+            p: [
+              "Diese Datenschutzerklärung gilt für die Windows-Desktop-Anwendung PrismDesk sowie das optionale Microsoft Store Add-on PrismDesk Pro (Lebenslang) (Store-ID: 9NPGLQMKK222), herausgegeben von DKC MediaSoft (Paketidentität: DKCMediaSoft.PrismDesk)."
+            ]
+          },
+          {
+            title: "Keine Erhebung personenbezogener Daten (Offline-First)",
+            p: [
+              "PrismDesk wurde nach dem Prinzip Privacy by Design entwickelt: Alle verarbeiteten Dateien und Inhalte verbleiben ausschließlich auf Ihrem lokalen Windows-Gerät."
+            ],
+            ul: [
+              "<strong>Kein Cloud-Upload:</strong> Dateien aus PDF-Workbench, OCR, Smart Scan, SOP-Studio, Datenschutz-Firewall, Medienkonverter, Datei-Hub und Automatisierungs-Workflows werden niemals an Server von DKC MediaSoft oder Drittanbieter übertragen.",
+              "<strong>Keine Telemetrie & Werbung:</strong> Die Software enthält weder Werbenetzwerke noch Analyse-Tracker oder automatische Absturzberichte.",
+              "<strong>Isolierte Dokumentkonvertierung:</strong> Interne Dokumentkonvertierungen laufen strikt offline mit Netzwerkblockade und Content-Security-Policy."
+            ]
+          },
+          {
+            title: "Erklärung lokaler Geräteberechtigungen",
+            p: [
+              "Nur auf Ihre ausdrückliche Aktion hin greift PrismDesk lokal auf folgende Systemfunktionen zu:"
+            ],
+            table: [
+              ["Ausgewählte Dateien & Ordner", "Lesen und Speichern von PDFs, Bildern, Office-Dokumenten, Archiven, überwachten Ordnern und Ordnersync ausschließlich an von Ihnen gewählten Pfaden.", "100 % Lokale Festplatte"],
+              ["Bildschirm-, Audio- & Kameraaufnahme", "Screenshots, SOP-Schritte und Studio-Aufnahmen (optional Mikrofon/Webcam) erfolgen nur, wenn Sie diese aktiv starten.", "100 % Lokaler RAM / Speicher"],
+              ["Zwischenablage-Verlauf", "Lokale Speicherung kopierter Texte. Sensible Einträge von Passwort-Managern (ExcludeClipboardContentFromMonitorProcessing) werden automatisch ignoriert; der Verlauf wird per Windows DPAPI verschlüsselt.", "Lokal verschlüsselt (DPAPI)"],
+              ["Verschlüsselter Datei-Tresor", "Authentifizierte Verschlüsselung mit Ihrem eigenen Passwort. Passwörter werden niemals gespeichert oder übertragen.", "100 % Lokale Festplatte"]
+            ]
+          },
+          {
+            title: "Lizenzierung, 3-Tage-Testversion & Microsoft Commerce",
+            p: [
+              "PrismDesk bietet eine kostenlose Basisversion, eine automatische 3-Tage-Pro-Testversion sowie einen optionalen Einmalkauf (PrismDesk Pro Lebenslang) über den Microsoft Store."
+            ],
+            ul: [
+              "<strong>Zahlungsabwicklung über Microsoft Store:</strong> Sämtliche Käufe, Rechnungen, Steuern und Erstattungen werden direkt durch die Microsoft Corporation (Windows.Services.Store) abgewickelt. DKC MediaSoft erhält keine Kreditkarten- oder Kontodaten.",
+              "<strong>Lokaler Testzeitraum-Schutz:</strong> Zur fairen Durchsetzung der 3-Tage-Testversion speichert PrismDesk einen mit Windows DPAPI verschlüsselten Zeitstempel samt Einweg-Hash der lokalen Geräte-ID ausschließlich lokal auf Ihrem PC."
+            ]
+          },
+          {
+            title: "Speicherdauer, Löschung & Kontrolle",
+            p: [
+              "Da DKC MediaSoft keine Nutzerdaten auf Servern speichert, behalten Sie jederzeit die volle Kontrolle:"
+            ],
+            ul: [
+              "Zwischenablage-Verlauf, eigene Workflows, Notizen und Ausgabedateien können jederzeit lokal gelöscht werden.",
+              "Mit dem PrismDesk-Tresor verschlüsselte Dateien lassen sich dauerhaft auch in der kostenlosen Version entschlüsseln."
+            ]
+          },
+          {
+            title: "Jugendschutz & Kinder",
+            p: [
+              "PrismDesk ist eine Produktivitätssoftware für alle Altersgruppen. Da keine personenbezogenen Daten erhoben werden, werden die Anforderungen von COPPA und vergleichbaren Schutzvorschriften vollständig erfüllt."
+            ]
+          },
+          {
+            title: "DSGVO (GDPR) & Internationale Datenschutzrechte",
+            p: [
+              "PrismDesk erfüllt die Anforderungen der EU-Datenschutz-Grundverordnung (DSGVO), des CCPA und des japanischen APPI durch konsequente Datenvermeidung: Es findet weder eine Datenerhebung noch eine Übermittlung in Drittländer statt. Für Abrechnungsdaten im Microsoft Store gelten die Datenschutzeinstellungen Ihres Microsoft-Kontos."
+            ]
+          },
+          {
+            title: "Änderungen & Kontakt",
+            p: [
+              "Wir können diese Datenschutzerklärung bei Funktionsänderungen oder gesetzlichen Anpassungen aktualisieren. Bei Fragen wenden Sie sich bitte direkt an den Herausgeber:"
+            ],
+            contact: true
+          }
+        ],
+        contactPublisher: "Herausgeber: DKC MediaSoft",
+        contactStore: "Microsoft Store Produkt: PrismDesk · Add-on-ID: 9NPGLQMKK222",
+        footer: "© 2026 DKC MediaSoft. Alle Rechte vorbehalten. PrismDesk — 100 % Offline Desktop-Studio."
+      },
+
+      fr: {
+        pageTitle: "PrismDesk — Politique de confidentialité | DKC MediaSoft",
+        pillOffline: "Traitement 100 % Hors Ligne",
+        pillZero: "Aucun envoi Cloud · Aucun suivi",
+        h1: "Politique de confidentialité",
+        heroDesc: "PrismDesk est une suite bureautique Windows 100 % hors ligne éditée par DKC MediaSoft. Vos fichiers, PDF, scans OCR, captures d'écran, enregistrements vidéo et votre presse-papiers ne quittent jamais votre ordinateur.",
+        metaPublisherLabel: "Éditeur",
+        metaProductLabel: "Application",
+        metaPackageLabel: "Identifiant du paquet",
+        metaUpdatedLabel: "Date d'effet",
+        metaUpdatedVal: "29 novembre 2026",
+        summary: [
+          { icon: "✓", green: true, title: "Zéro collecte de données", text: "Nous ne collectons, ne vendons et ne transmettons aucune donnée personnelle ni statistique d'usage." },
+          { icon: "⌂", green: true, title: "100 % Sur votre PC", text: "PDF, OCR, guides SOP, Pare-feu Confidentialité, Vidéo et Coffre-fort s'exécutent localement." },
+          { icon: "⊘", green: false, title: "Sans publicité ni télémétrie", text: "Aucun SDK publicitaire, aucun traceur comportemental et aucune synchronisation cloud cachée." },
+          { icon: "★", green: false, title: "Paiement Microsoft Store", text: "L'achat unique Pro à vie est géré par Microsoft Commerce — nous n'avons jamais accès à votre carte." }
+        ],
+        thPerm: "Accès local",
+        thPurpose: "Finalité",
+        thStorage: "Stockage des données",
+        sections: [
+          {
+            title: "Portée et identité de l'éditeur",
+            p: [
+              "La présente Politique de confidentialité s'applique à l'application Windows PrismDesk et à son extension optionnelle PrismDesk Pro (À vie) sur le Microsoft Store (Store ID : 9NPGLQMKK222), édités par DKC MediaSoft (Identifiant : DKCMediaSoft.PrismDesk)."
+            ]
+          },
+          {
+            title: "Aucune collecte de données & Architecture 100 % hors ligne",
+            p: [
+              "PrismDesk est conçu dès l'origine pour que chaque document, image, facture, PDF, capture d'écran, vidéo ou tableau traité demeure strictement sur votre appareil Windows."
+            ],
+            ul: [
+              "<strong>Aucun envoi vers le cloud :</strong> Les fichiers traités dans les outils PDF, OCR, Smart Scan, SOP, Pare-feu Confidentialité, Médias, Gestionnaire de fichiers et Automatisations ne sont jamais téléversés vers les serveurs de DKC MediaSoft ni vers un cloud tiers.",
+              "<strong>Zéro télémétrie ni publicité :</strong> Aucun réseau publicitaire, aucun traceur tiers et aucun envoi automatique de rapports en arrière-plan.",
+              "<strong>Conversion isolée hors ligne :</strong> La conversion locale bloque toute résolution réseau externe et applique une politique CSP stricte."
+            ]
+          },
+          {
+            title: "Explication des accès locaux à l'appareil",
+            p: [
+              "Uniquement lorsque vous lancez explicitement une action, PrismDesk accède localement aux éléments suivants :"
+            ],
+            table: [
+              ["Fichiers & Dossiers sélectionnés", "Lecture et enregistrement de PDF, images, documents Office, archives, Dossiers surveillés et Synchronisation uniquement dans les emplacements que vous choisissez.", "100 % Disque local"],
+              ["Capture écran, audio & webcam", "Captures d'écran, étapes SOP et enregistrements Studio (micro/webcam en option) uniquement lorsque vous les déclenchez.", "100 % RAM / Disque local"],
+              ["Historique du presse-papiers", "Sauvegarde locale des textes copiés. Ignore automatiquement les données sensibles des gestionnaires de mots de passe (ExcludeClipboardContentFromMonitorProcessing) et chiffre l'historique via Windows DPAPI.", "Fichier local chiffré (DPAPI)"],
+              ["Coffre-fort chiffré (Vault)", "Chiffrement authentifié local protégé par votre mot de passe. DKC MediaSoft ne stocke ni ne peut récupérer votre mot de passe.", "100 % Disque local"]
+            ]
+          },
+          {
+            title: "Licence, Essai gratuit de 3 jours & Microsoft Commerce",
+            p: [
+              "PrismDesk propose une version gratuite, un essai Pro automatique de 3 jours lors de la première installation, et une licence perpétuelle unique PrismDesk Pro (À vie) via le Microsoft Store."
+            ],
+            ul: [
+              "<strong>Facturation Microsoft Store :</strong> Les achats, factures, taxes et remboursements sont intégralement traités par Microsoft Corporation via Windows.Services.Store. DKC MediaSoft ne reçoit jamais vos coordonnées bancaires.",
+              "<strong>Protection locale de l'essai 3 jours :</strong> Pour garantir un essai équitable, PrismDesk stocke localement un horodatage chiffré par Windows DPAPI associé à une empreinte cryptographique à sens unique de l'identifiant local Windows. Cette empreinte ne quitte jamais votre PC."
+            ]
+          },
+          {
+            title: "Conservation, suppression et contrôle utilisateur",
+            p: [
+              "DKC MediaSoft ne détenant aucun serveur de données utilisateur, vous conservez un contrôle total à tout moment :"
+            ],
+            ul: [
+              "Vous pouvez effacer votre historique du presse-papiers, vos flux personnalisés, notes ou fichiers exportés à tout moment.",
+              "Le déchiffrement de vos fichiers PrismDesk Vault reste gratuit à vie — vos données ne sont jamais bloquées."
+            ]
+          },
+          {
+            title: "Protection des mineurs",
+            p: [
+              "PrismDesk est un outil de productivité tout public. Ne collectant aucune donnée personnelle, il respecte la loi COPPA ainsi que les réglementations internationales équivalentes."
+            ]
+          },
+          {
+            title: "Conformité RGPD (GDPR) et réglementations internationales",
+            p: [
+              "PrismDesk respecte le Règlement Général sur la Protection des Données (RGPD), le CCPA et l'APPI par minimisation absolue : aucune donnée personnelle n'est collectée, transférée hors frontières ni stockée sur des serveurs externes."
+            ]
+          },
+          {
+            title: "Mises à jour et contact",
+            p: [
+              "Cette politique peut être mise à jour lors d'évolutions fonctionnelles ou légales. La date d'effet en haut de page indique la dernière version. Pour toute question :"
+            ],
+            contact: true
+          }
+        ],
+        contactPublisher: "Éditeur : DKC MediaSoft",
+        contactStore: "Produit Microsoft Store : PrismDesk · ID Extension : 9NPGLQMKK222",
+        footer: "© 2026 DKC MediaSoft. Tous droits réservés. PrismDesk — Studio Bureautique 100 % Hors Ligne."
+      }
+    };
+
+    function detectInitialLang() {
+      const params = new URLSearchParams(window.location.search);
+      const q = (params.get("lang") || "").toLowerCase().slice(0, 2);
+      if (CONTENT[q]) return q;
+      const saved = localStorage.getItem("prismdesk_privacy_lang");
+      if (saved && CONTENT[saved]) return saved;
+      const nav = (navigator.language || "en").toLowerCase().slice(0, 2);
+      return CONTENT[nav] ? nav : "en";
+    }
+
+    function render(lang) {
+      const c = CONTENT[lang] || CONTENT.en;
+      document.documentElement.lang = lang;
+      document.title = c.pageTitle;
+      localStorage.setItem("prismdesk_privacy_lang", lang);
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.lang === lang);
+      });
+
+      const summaryHtml = c.summary.map((s) => `
+        <div class="summary-card ${s.green ? "green" : ""}">
+          <div class="summary-icon" aria-hidden="true">${s.icon}</div>
+          <h3 class="summary-title">${s.title}</h3>
+          <p class="summary-text">${s.text}</p>
+        </div>
+      `).join("");
+
+      const sectionsHtml = c.sections.map((sec, idx) => {
+        const ps = (sec.p || []).map((t) => `<p>${t}</p>`).join("");
+        const ul = sec.ul ? `<ul>${sec.ul.map((li) => `<li>${li}</li>`).join("")}</ul>` : "";
+        const tbl = sec.table ? `
+          <div class="perm-table-wrap">
+            <table>
+              <thead>
+                <tr><th>${c.thPerm}</th><th>${c.thPurpose}</th><th>${c.thStorage}</th></tr>
+              </thead>
+              <tbody>
+                ${sec.table.map((row) => `<tr><td>${row[0]}</td><td>${row[1]}</td><td>${row[2]}</td></tr>`).join("")}
+              </tbody>
+            </table>
+          </div>
+        ` : "";
+        const contact = sec.contact ? `
+          <div class="contact-box">
+            <div>
+              <strong>${c.contactPublisher}</strong><br/>
+              <span style="color: var(--text-2);">${c.contactStore}</span>
+            </div>
+            <div><span class="mono">DKCMediaSoft.PrismDesk</span></div>
+          </div>
+        ` : "";
+        return `
+          <section class="section">
+            <h2><span class="sec-num">${idx + 1}</span><span>${sec.title}</span></h2>
+            ${ps}${ul}${tbl}${contact}
+          </section>
+        `;
+      }).join("");
+
+      document.getElementById("app").innerHTML = `
+        <section class="hero">
+          <div class="pill-row">
+            <span class="pill pill-green"><span class="dot"></span>${c.pillOffline}</span>
+            <span class="pill pill-blue">${c.pillZero}</span>
+          </div>
+          <h1>${c.h1}</h1>
+          <p class="hero-desc">${c.heroDesc}</p>
+          <div class="meta-bar">
+            <span>${c.metaPublisherLabel}: <strong>DKC MediaSoft</strong></span>
+            <span>${c.metaProductLabel}: <strong>PrismDesk v1.0</strong></span>
+            <span>${c.metaPackageLabel}: <span class="mono">DKCMediaSoft.PrismDesk</span></span>
+            <span>${c.metaUpdatedLabel}: <strong>${c.metaUpdatedVal}</strong></span>
+          </div>
+        </section>
+
+        <section class="summary-grid">${summaryHtml}</section>
+
+        <article class="policy-card">${sectionsHtml}</article>
+      `;
+
+      document.getElementById("footer").textContent = c.footer;
+    }
+
+    // Theme init
+    const savedTheme = localStorage.getItem("prismdesk_privacy_theme");
+    const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    const initTheme = savedTheme || (prefersDark ? "dark" : "light");
+    document.documentElement.setAttribute("data-theme", initTheme);
+
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      const cur = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", cur);
+      localStorage.setItem("prismdesk_privacy_theme", cur);
+    });
+
+    document.querySelectorAll(".lang-btn").forEach((btn) => {
+      btn.addEventListener("click", () => render(btn.dataset.lang));
+    });
+
+    render(detectInitialLang());
+  </script>
+</body>
+</html>
